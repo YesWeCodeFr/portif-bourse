@@ -56,6 +56,8 @@ Un utilisateur peut enregistrer un achat et retrouver un portefeuille cohérent,
 
 - parent — _bmad-output/initiative-portif-bourse/initiative-portif-bourse.md, Requirements R1, R6, R13, R14, R15
 - architecture — _bmad-output/initiative-portif-bourse/architecture-portif-bourse/architecture-portif-bourse.md
+- UX design — _bmad-output/initiative-portif-bourse/ux-portif-bourse/DESIGN.md, composants de formulaire et de transaction
+- UX experience — _bmad-output/initiative-portif-bourse/ux-portif-bourse/EXPERIENCE.md, configuration initiale, ajout d’opération, transactions et parcours 2–3
 
 ## Notes
 

@@ -61,6 +61,8 @@ Un investisseur peut constater l’état et la performance latente de son portef
 
 - brainstorming — _bmad-output/brainstorm-portif-bourse/brainstorm-portif-bourse.md, Vision à Points à préciser
 - architecture — _bmad-output/initiative-portif-bourse/architecture-portif-bourse/architecture-portif-bourse.md
+- UX design — _bmad-output/initiative-portif-bourse/ux-portif-bourse/DESIGN.md, identité visuelle et composants
+- UX experience — _bmad-output/initiative-portif-bourse/ux-portif-bourse/EXPERIENCE.md, architecture de l’information, états, interactions et parcours clés
 
 ## Notes
 

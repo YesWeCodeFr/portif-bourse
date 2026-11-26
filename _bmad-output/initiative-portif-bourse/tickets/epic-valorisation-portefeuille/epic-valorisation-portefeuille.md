@@ -42,6 +42,8 @@ Un utilisateur peut comprendre la valeur et la performance latente de chaque pos
 
 - parent — _bmad-output/initiative-portif-bourse/initiative-portif-bourse.md, Requirements R3, R4, R10, R11, R16
 - architecture — _bmad-output/initiative-portif-bourse/architecture-portif-bourse/architecture-portif-bourse.md
+- UX design — _bmad-output/initiative-portif-bourse/ux-portif-bourse/DESIGN.md, synthèse, positions et graphiques
+- UX experience — _bmad-output/initiative-portif-bourse/ux-portif-bourse/EXPERIENCE.md, portefeuille, répartition, tableau des positions, fraîcheur et parcours 1
 
 ## Notes
 

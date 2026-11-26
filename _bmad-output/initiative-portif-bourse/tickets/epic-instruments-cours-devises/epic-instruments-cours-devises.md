@@ -42,6 +42,8 @@ Un instrument et un taux de change peuvent être identifiés, récupérés, hist
 
 - parent — _bmad-output/initiative-portif-bourse/initiative-portif-bourse.md, Requirements R2, R7, R8, R9, R12
 - architecture — _bmad-output/initiative-portif-bourse/architecture-portif-bourse/architecture-portif-bourse.md
+- UX design — _bmad-output/initiative-portif-bourse/ux-portif-bourse/DESIGN.md, résultats d’instrument et graphique historique
+- UX experience — _bmad-output/initiative-portif-bourse/ux-portif-bourse/EXPERIENCE.md, recherche d’instrument, détail d’instrument et parcours 4
 
 ## Notes
 
