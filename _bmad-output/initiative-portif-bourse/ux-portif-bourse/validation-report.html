@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Validation UX — Portif Bourse</title>
+<style>
+:root{--bg:#fafaf9;--surface:#fff;--border:#e7e5e4;--text:#1c1917;--muted:#78716c;--good:#15803d;--mid:#a16207;--old:#c2410c}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 system-ui,sans-serif}.container{max-width:960px;margin:auto;padding:32px 24px 64px}header{padding-bottom:16px;border-bottom:1px solid var(--border);margin-bottom:24px}h1{font-size:24px;margin:0}header p{color:var(--muted);margin:4px 0 0}.synthesis,.category,.extra{background:var(--surface);border:1px solid var(--border);border-radius:8px;margin-bottom:14px}.synthesis{padding:18px 22px;border-left:3px solid var(--good)}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:22px 0}.card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:12px 14px}.card small{display:block;color:var(--muted)}.card b{color:var(--good)}details{padding:0 20px 16px}summary{padding:14px 0;cursor:pointer;font-weight:650}h2{font-size:17px;margin:0 0 8px}h3{font-size:15px;margin:16px 0 4px}.tag{font-size:11px;color:var(--old);text-transform:uppercase}li{margin:.25em 0}a{color:#056AEC}footer{border-top:1px solid var(--border);margin-top:28px;padding-top:14px;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body><main class="container">
+<header><h1>Portif Bourse — Rapport de validation UX</h1><p>DESIGN.md · EXPERIENCE.md · 26 novembre 2026</p></header>
+<section class="synthesis"><strong>Résultat après corrections</strong><p>Les revues initiales ont révélé des lacunes dans la couverture des exigences, les états, la cohérence des composants et l’accessibilité mobile. Les spines et la maquette ont été mises à jour pour traiter ces constats. Aucun blocage connu ne reste. Quelques choix de navigation et de microcopie sont reportés à l’implémentation.</p></section>
+<section class="cards">
+<div class="card"><small>Couverture des parcours</small><b>Traité</b></div><div class="card"><small>Complétude des tokens</small><b>Adéquate</b></div><div class="card"><small>Couverture des composants</small><b>Traité</b></div><div class="card"><small>Couverture des états</small><b>Traité</b></div><div class="card"><small>Références visuelles</small><b>Adéquates</b></div><div class="card"><small>Cohérence avec l’initiative</small><b>Traité</b></div><div class="card"><small>Forme des documents</small><b>Adéquate</b></div></section>
+<section class="category"><details open><summary>Parcours et exigences — corrections</summary><p>Les parcours couvrent désormais les exigences de valorisation, d’achat, de configuration initiale et d’historique d’instrument. Les parcours sont reliés aux IDs R de l’initiative ; la panne de rafraîchissement des cours a un traitement visible.</p></details></section>
+<section class="category"><details><summary>Tokens et contraste — corrections</summary><p>Les variantes clair/sombre des composants et des couleurs de performance sont explicites. Le focus clavier utilise un contour visible. La sarcelle de référence sur ivoire est réservée aux éléments graphiques ; la variante textuelle respecte AA.</p></details></section>
+<section class="category"><details><summary>Composants et états — corrections</summary><p>Les noms et spécifications visuelles/comportementales sont harmonisés. Les états de premier démarrage, de recherche, de transactions et de préférences sont documentés.</p></details></section>
+<section class="category"><details><summary>Accessibilité mobile — corrections</summary><p>Sur téléphone, les positions sont spécifiées sous forme de cartes libellé-valeur. Le graphique vide n’évoque plus une donnée réelle et le focus est défini. La maquette représente un portefeuille vide sans valeurs fictives.</p></details></section>
+<section class="extra"><details><summary>Sources des revues</summary><ul><li><a href="review-rubric.md">Revue de couverture et cohérence</a> — 2 constats élevés, 5 moyens et 4 faibles, traités.</li><li><a href="review-accessibility.md">Revue d’accessibilité</a> — point mobile et améliorations de maquette traités.</li></ul></details></section>
+<footer>Maquette : mockups/portfolio-dashboard.html · Spines : DESIGN.md et EXPERIENCE.md · Aucun point bloquant connu après corrections.</footer>
+</main></body></html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portif Bourse — Portefeuille</title>
+<style>
+/* Gouverné par DESIGN.md: Brand & Style, Colors, Typography, Layout & Spacing, Components.
+   EXPERIENCE.md: Architecture de l’information, États de l’interface, Accessibilité. */
+:root{color-scheme:dark;--bg:#030A18;--surface:#0B1629;--surface2:#071122;--text:#FDFDFD;--muted:#C3CDDC;--quiet:#9AA8BC;--line:#25334A;--cyan:#3BECFF;--teal:#44E6F0;--green:#56D68B;--red:#FF7585;--radius:14px;--shadow:0 16px 40px #0004}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}button{font:inherit;color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}.shell{min-height:100vh;display:grid;grid-template-columns:248px 1fr}.sidebar{border-right:1px solid var(--line);padding:28px 18px;display:flex;flex-direction:column;gap:38px}.brand{display:flex;gap:12px;align-items:center;font-size:18px;font-weight:700;letter-spacing:-.02em}.mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(145deg,var(--cyan),#056AEC);display:grid;place-items:center;color:#030A18;font-weight:900}.nav{display:grid;gap:8px}.nav a{color:var(--muted);text-decoration:none;padding:11px 13px;border-radius:9px;display:flex;gap:12px;align-items:center}.nav a.active{background:#10233B;color:var(--cyan);font-weight:600}.nav .ico{width:20px;text-align:center}.sidebar-foot{margin-top:auto;color:var(--quiet);font-size:13px;padding:0 12px}.main{min-width:0}.topbar{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:flex-end;padding:0 42px;gap:14px;color:var(--muted);font-size:14px}.avatar{width:34px;height:34px;border-radius:50%;background:#12233A;color:var(--cyan);display:grid;place-items:center;font-weight:700}.content{max-width:1440px;margin:0 auto;padding:40px 44px 64px}.heading{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin-bottom:28px}.eyebrow{font-size:13px;color:var(--quiet);margin:0 0 5px}h1{font-size:30px;letter-spacing:-.035em;margin:0;line-height:1.2}.subtitle{color:var(--muted);margin:9px 0 0}.primary{background:var(--cyan);color:var(--bg);border:0;border-radius:10px;padding:12px 17px;font-weight:700;box-shadow:0 4px 18px #3BECFF20;cursor:pointer;white-space:nowrap}.primary .plus{font-size:20px;vertical-align:-1px;margin-right:7px}.grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(310px,.85fr);gap:20px}.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}.summary{padding:26px 28px 24px;position:relative;overflow:hidden}.summary:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #3BECFF12;border-radius:50%;right:-104px;top:-146px;box-shadow:0 0 0 24px #3BECFF08,0 0 0 52px #3BECFF05;pointer-events:none}.card-label{font-size:14px;color:var(--muted);margin:0}.amount{font-size:38px;line-height:1.2;font-weight:650;letter-spacing:-.04em;margin:14px 0 8px}.delta{color:var(--quiet);font-size:13px;display:flex;align-items:center;gap:8px}.info{width:16px;height:16px;border:1px solid #657991;border-radius:50%;display:inline-grid;place-items:center;font-size:10px;color:var(--muted)}.summary-bottom{border-top:1px solid var(--line);margin-top:23px;padding-top:18px;display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px}.cash-dot{width:8px;height:8px;border-radius:50%;background:var(--teal)}.cash-value{margin-left:auto;color:var(--text);font-weight:600}.chart-card{padding:23px 24px;display:flex;flex-direction:column}.card-head{display:flex;justify-content:space-between;gap:12px;align-items:center}.card-head h2{font-size:16px;margin:0;font-weight:620}.period{font-size:12px;color:var(--quiet);border:1px solid var(--line);border-radius:7px;padding:5px 8px}.chart-empty{display:grid;place-items:center;flex:1;min-height:150px;position:relative}.chart-note{margin:0;color:var(--quiet);font-size:12px;text-align:center}.table-card{margin-top:20px;overflow:hidden}.table-head{padding:22px 24px;display:flex;justify-content:space-between;align-items:center}.table-head h2{font-size:17px;margin:0}.table-head p{font-size:13px;color:var(--quiet);margin:5px 0 0}.more{background:transparent;border:1px solid var(--line);border-radius:8px;padding:8px 12px;color:var(--muted);font-size:13px}.table-scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:760px}th{text-align:right;padding:13px 16px;color:var(--quiet);font-size:11px;text-transform:uppercase;letter-spacing:.055em;font-weight:600;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}td{text-align:right;padding:18px 16px;color:var(--muted);border-bottom:1px solid var(--line);font-size:14px}th:first-child,td:first-child{text-align:left;padding-left:24px}.empty{padding:34px 24px 38px;text-align:center}.empty-icon{width:44px;height:44px;border:1px solid var(--line);border-radius:14px;margin:0 auto 13px;display:grid;place-items:center;color:var(--cyan);font-size:20px;background:var(--surface2)}.empty h3{font-size:15px;margin:0 0 5px}.empty p{max-width:420px;margin:0 auto;color:var(--quiet);font-size:13px}.footnote{font-size:12px;color:var(--quiet);margin:20px 2px 0}.mobile-nav{display:none}
+@media(max-width:900px){.shell{grid-template-columns:76px 1fr}.sidebar{padding:22px 11px;align-items:center}.brand span,.nav .label,.sidebar-foot{display:none}.nav{width:100%}.nav a{justify-content:center;padding:12px 0}.topbar{padding:0 24px}.content{padding:32px 24px}.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.shell{display:block;padding-bottom:68px}.sidebar{display:none}.topbar{height:60px;padding:0 18px}.content{padding:24px 16px 30px;display:flex;flex-direction:column}.heading{display:block;margin-bottom:20px}.heading .primary{margin-top:17px;width:100%}h1{font-size:26px}.subtitle{font-size:14px}.grid{display:contents}.summary{order:1;padding:21px}.amount{font-size:34px}.chart-card{order:3;min-height:280px}.table-card{order:2;margin-top:14px}.table-head{padding:19px 17px}.table-head h2{font-size:16px}.table-scroll{overflow:visible}table{min-width:0}thead{display:none}.empty{padding:27px 18px 31px}.mobile-nav{position:fixed;z-index:5;bottom:0;left:0;right:0;display:flex;justify-content:space-around;background:#071122;border-top:1px solid var(--line);padding:9px 8px calc(9px + env(safe-area-inset-bottom))}.mobile-nav a{display:grid;gap:2px;justify-items:center;color:var(--quiet);font-size:10px;text-decoration:none}.mobile-nav a.active{color:var(--cyan)}.mobile-nav .ico{font-size:17px}.footnote{order:4;line-height:1.45}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" aria-label="Navigation principale">
+    <div class="brand"><div class="mark" aria-hidden="true">P</div><span>Portif Bourse</span></div>
+    <nav class="nav">
+      <a class="active" href="#portfolio" aria-current="page"><span class="ico" aria-hidden="true">▦</span><span class="label">Portefeuille</span></a>
+      <a href="#transactions"><span class="ico" aria-hidden="true">↔</span><span class="label">Transactions</span></a>
+      <a href="#preferences"><span class="ico" aria-hidden="true">⚙</span><span class="label">Préférences</span></a>
+    </nav>
+    <div class="sidebar-foot">Suivi du portefeuille</div>
+  </aside>
+  <main class="main" id="portfolio">
+    <div class="topbar"><span>Portefeuille personnel</span><div class="avatar" aria-label="Profil">P</div></div>
+    <div class="content">
+      <header class="heading">
+        <div><p class="eyebrow">Vue d’ensemble</p><h1>Mon portefeuille</h1><p class="subtitle">État actuel de vos positions et liquidités.</p></div>
+        <button class="primary"><span class="plus" aria-hidden="true">+</span>Ajouter une opération</button>
+      </header>
+      <section class="grid" aria-label="Synthèse du portefeuille">
+        <article class="card summary">
+          <p class="card-label">Valeur actuelle estimée</p>
+          <p class="amount">0,00&nbsp;€</p>
+          <div class="summary-bottom"><span class="cash-dot" aria-hidden="true"></span><span>Liquidités</span><span class="cash-value">0,00&nbsp;€</span></div>
+        </article>
+        <article class="card chart-card">
+          <div class="card-head"><h2>Répartition du portefeuille</h2><span class="period">Valeur actuelle</span></div>
+          <div class="chart-empty"><div class="empty-icon" aria-hidden="true">◌</div><p class="chart-note">La répartition s’affichera lorsque le portefeuille contiendra des positions ou des liquidités.</p></div>
+        </article>
+      </section>
+      <section class="card table-card" aria-labelledby="positions-title">
+        <div class="table-head"><div><h2 id="positions-title">Positions</h2><p>Instruments détenus dans votre portefeuille</p></div><button class="more">Historique des transactions&nbsp; →</button></div>
+        <div class="table-scroll">
+          <table><thead><tr><th>Instrument</th><th>Quantité</th><th>Dernier cours</th><th>Valeur actuelle</th><th>Coût d’acquisition</th><th>Plus / moins-value</th></tr></thead>
+          <tbody><tr><td colspan="6"><div class="empty"><div class="empty-icon" aria-hidden="true">▤</div><h3>Aucune position pour l’instant</h3><p>Enregistrez un apport de liquidités ou un premier achat pour commencer à suivre votre portefeuille.</p></div></td></tr></tbody></table>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+<nav class="mobile-nav" aria-label="Navigation mobile"><a class="active" href="#portfolio"><span class="ico" aria-hidden="true">▦</span>Portefeuille</a><a href="#transactions"><span class="ico" aria-hidden="true">↔</span>Transactions</a><a href="#preferences"><span class="ico" aria-hidden="true">⚙</span>Réglages</a></nav>
+</body>
+</html>
